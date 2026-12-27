@@ -1,0 +1,27 @@
+# AICT My Work
+
+## Purpose
+My academic projects for the AICT lab, uploaded to practise GitHub.
+
+## Projects
+- Excel-Projects/Student-Marks-Workbook.xlsx: anonymized student marks with charts
+- PowerPoint-Presentations/Inside-Out-Presentation.pptx: a short story about emotions
+- PowerPoint-Presentations/Solar-System-Presentation.pptx: the planets
+- PowerPoint-Presentations/Logic-Gates-Presentation.pptx: OR, AND and XOR truth tables
+- Word-Projects/Spiderman-Movie-Pamphlet.docx: a movie pamphlet
+- Overleaf-Project/: a LaTeX report about computers
+
+## Tools Used
+Microsoft Excel, PowerPoint, Word, Overleaf, Git Bash and GitHub.
+
+## Learning Outcomes
+- Organizing project files
+- Using formulas and charts
+- Designing presentations and documents
+- Writing a report in LaTeX
+- Uploading work with Git and GitHub
+Click File → Save As.
+Open your AICT-My-Work folder. Save it there, not inside one of the four smaller folders.
+In File name, type README.md.
+In Save as type, choose All files.
+Click Save.
